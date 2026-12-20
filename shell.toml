@@ -1,0 +1,144 @@
+# Empty Frame shell: night green ground, canvas cream text, one gold frame.
+
+[bar]
+background       = "#010f09"
+background-alpha = 1.0
+text             = "#dcd2b8"
+active           = "#d8b068"
+scale-with-font  = true
+size-horizontal  = 26
+size-vertical    = 28
+
+[hyprland]
+active-border            = "rgb(e07a56) rgb(dcd2b8) rgb(7fada2) 45deg"
+active-border-foreground = "rgb(e07a56) rgb(dcd2b8) rgb(7fada2) 45deg"
+
+[controls]
+normal-color        = "#dcd2b8"
+normal-fill-alpha   = 0.04
+normal-border       = "#74897d"
+normal-border-width = 1
+normal-border-alpha = 0.42
+
+hover-cursor-color        = "#f1ead8"
+hover-cursor-fill-alpha   = 0.08
+hover-cursor-border       = "#7fada2"
+hover-cursor-border-width = 1
+hover-cursor-border-alpha = 0.78
+
+focus-color        = "#f1ead8"
+focus-fill-alpha   = 0.08
+focus-border       = "#d8b068"
+focus-border-width = 1
+focus-border-alpha = 1.0
+
+selected-color        = "#f1ead8"
+selected-fill-alpha   = 0.16
+selected-border       = "#7fada2"
+selected-border-width = 1
+selected-border-alpha = 0.9
+
+pressed-color        = "#d8b068"
+pressed-fill-alpha   = 0.18
+selection-color      = "#7fada2"
+selection-fill-alpha = 0.24
+
+[spacing]
+scale           = 1.0
+scale-with-font = true
+
+[font]
+base-size = 12
+
+[popups]
+background       = "#010f09"
+background-alpha = 1.0
+text             = "#dcd2b8"
+border           = "#7fada2"
+border-alpha     = 0.72
+border-width     = 1
+
+[tooltip]
+background       = "#010b06"
+background-alpha = 0.97
+text             = "#dcd2b8"
+border           = "#74897d"
+border-alpha     = 0.78
+border-width     = 1
+
+[notifications]
+background       = "#010f09"
+background-alpha = 1.0
+text             = "#dcd2b8"
+border           = "#7fada2"
+border-alpha     = 0.72
+border-width     = 1
+countdown        = "#e07a56"
+
+[launcher]
+background                = "#010f09"
+background-alpha          = 0.98
+text                      = "#dcd2b8"
+border                    = "#7fada2"
+border-alpha              = 0.72
+border-width              = 1
+scrim                     = "#010b06"
+scrim-alpha               = 0.66
+selected-background       = "#3a3a22"
+selected-background-alpha = 0.82
+selected-text             = "#d8b068"
+selected-border           = "#d8b068"
+selected-border-alpha     = 0.9
+selected-border-width     = "0 0 0 2"
+
+[menu]
+background                = "#010f09"
+background-alpha          = 1.0
+text                      = "#dcd2b8"
+border                    = "#7fada2"
+border-alpha              = 0.72
+border-width              = 1
+scrim                     = "#010b06"
+scrim-alpha               = 0.66
+selected-background       = "#3a3a22"
+selected-background-alpha = 0.82
+selected-text             = "#d8b068"
+selected-border           = "#d8b068"
+selected-border-alpha     = 0.9
+selected-border-width     = "0 0 0 2"
+
+[polkit]
+background       = "#010f09"
+background-alpha = 1.0
+text             = "#dcd2b8"
+text-error       = "#d4585a"
+border           = "#7fada2"
+border-error     = "#d4585a"
+border-alpha     = 0.72
+border-width     = 1
+scrim            = "#010b06"
+scrim-alpha      = 0.66
+accent           = "#d8b068"
+
+[lock]
+background       = "#0c281d"
+background-alpha = 0.88
+text             = "#dcd2b8"
+placeholder      = "#74897d"
+text-error       = "#d4585a"
+border           = "#7fada2"
+border-active    = "#d8b068"
+border-error     = "#d4585a"
+border-alpha     = 0.82
+border-width     = 1
+selection        = "#3a3a22"
+selection-alpha  = 0.82
+
+[image-picker]
+scrim                   = "#010b06"
+scrim-alpha             = 0.58
+text                    = "#dcd2b8"
+selected-border         = "#d8b068"
+selected-border-alpha   = 0.92
+unselected-border       = "#74897d"
+unselected-border-alpha = 0.48

@@ -1,0 +1,9 @@
+# cliamp theme - Empty Frame
+# Installed by THPM to ~/.config/cliamp/themes/omarchy.toml
+# thpm:cliamp-use-native
+accent = "#d8b068"     # frame gold: active item and focus
+bright_fg = "#f1ead8"  # bright canvas cream: primary text and time
+fg = "#74897d"         # muted grey-green: secondary text
+green = "#7fada2"      # sea green: playing indicator and spectrum lows
+yellow = "#d8b068"     # frame gold: spectrum mids and warnings
+red = "#d4585a"         # alarm red: spectrum peaks and errors
