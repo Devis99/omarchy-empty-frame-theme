@@ -20,7 +20,7 @@ omarchy theme install https://github.com/Devis99/omarchy-empty-frame-theme
 - A slow loop for every wallpaper: the sea moves inside the painting, the coffee steams, a pair of painted eyes looks away.
 - An intro for every wallpaper: a dark room until one light finds it, or a security camera that sees the thief first.
 - Omarchy shell colors, with sea green popups and an active border that runs from orange through canvas to sea green.
-- App themes for Discord (Vencord), GTK, Zen, Zed, Neovim, btop, cava, and cliamp.
+- App themes for Discord (Vencord), GTK, Zen, Zed, btop, cava, and cliamp.
 - The whole palette as a Base24 scheme in `empty-frame-base24.yaml`.
 
 ## Palette
