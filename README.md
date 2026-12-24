@@ -1,5 +1,7 @@
 <h1 align="center">Empty Frame</h1>
 
+<p align="center"><a href="https://themes.omarchy.org/themes/empty-frame"><img src="https://themes.omarchy.org/badge-logo.svg" alt="Listed on Omarchy Theme Marketplace"></a></p>
+
 <p align="center"><b>Boston, 18 March 1990. Two policemen ring the bell. They are not policemen.</b><br>A dark Omarchy theme about the night thirteen works of art left a museum and the frames stayed on the wall.</p>
 
 ![Empty Frame desktop: a tiled terminal in a dark room while a flashlight finds a stormy sea painting](preview.png)
